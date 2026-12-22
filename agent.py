@@ -5,7 +5,7 @@ Root agent `battery_bidding_analyst` coordinates three sub-agents:
 - market_strategist: reads price signals, recommends bid bands.
 - compliance_checker: checks the recommendation against AEMO-style rules.
 
-The LLM is Groq's llama-3.3-70b-versatile via LiteLLM. The API key comes
+The LLM is Groq's openai/gpt-oss-120b via LiteLLM. The API key comes
 from the GROQ_API_KEY environment variable only — never hardcoded.
 `adk web` in this directory serves this app using `root_agent` below.
 """
@@ -20,7 +20,7 @@ from tools import (
     summarise_intervals,
 )
 
-MODEL = "groq/llama-3.3-70b-versatile"
+MODEL = "groq/openai/gpt-oss-120b"
 
 
 def _model() -> LiteLlm:

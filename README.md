@@ -15,7 +15,7 @@ battery_bidding_analyst (root, coordinates)
 └── compliance_checker   — AEMO-style rules: rebid reason, ramp, SoC
 ```
 
-- **LLM:** Groq `llama-3.3-70b-versatile` via LiteLLM
+- **LLM:** Groq `openai/gpt-oss-120b` via LiteLLM
   (`google.adk.models.lite_llm.LiteLlm`). The key comes from the
   `GROQ_API_KEY` environment variable only — it is never in any file.
 - **Tools** (`tools.py`) are plain Python functions, so they are unit-tested
